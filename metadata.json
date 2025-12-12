@@ -1,0 +1,8 @@
+{
+  "name": "叉车管家 (Forklift Manager)",
+  "description": "智能叉车车队管理系统。提供实时监控、电池管理、报修维护及智能作业调度功能。",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
